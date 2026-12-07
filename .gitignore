@@ -49,6 +49,8 @@ xcuserdata
 
 # for Visual C++
 Debug
+# Yoga stores source files in this directory.
+!/Dora/entry/src/main/cpp/3rdParty/yoga/debug/
 Release
 *.user
 *.ncb
